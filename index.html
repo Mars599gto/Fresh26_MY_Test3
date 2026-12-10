@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 NXT Fresh 人才培育計畫｜海外班課程（馬來西亞吉隆坡）</title>
+  <meta name="description" content="溫世仁文教基金會 2027 NXT Fresh 人才培育計畫海外班課程，誠摯邀請 2020-2026 台灣班結訓學員前往馬來西亞吉隆坡進行 9 天 8 夜全英文跨文化實戰。" />
+
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: '#F6AB00',
+            accentHover: '#D99600',
+            charcoal: '#333333',
+            neutralGray: '#595959',
+            surface: '#F8F9FA',
+            borderSubtle: '#E5E7EB'
+          },
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans TC', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --primary-accent: #F6AB00;
+      --primary-hover: #D99600;
+      --text-primary: #333333;
+      --text-secondary: #595959;
+      --bg-primary: #FFFFFF;
+      --bg-surface: #F8F9FA;
+      --border-subtle: #E5E7EB;
+      --ease-swiss: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-padding-top: 88px;
+    }
+
+    html, body {
+      overflow-x: hidden;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Keyboard Accessibility Focus Ring */
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+      outline: 2px solid #333333;
+      outline-offset: 2px;
+    }
+
+    /* Typography Hierarchy */
+    .hero-h1 {
+      font-size: clamp(2.25rem, 5vw, 4.15rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .section-h2 {
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .card-h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .caption-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Section Vertical Rhythm */
+    .section-spacing {
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+    @media (min-width: 1024px) {
+      .section-spacing {
+        padding-top: 104px;
+        padding-bottom: 104px;
+      }
+    }
+
+    /* CTA Buttons (WCAG AAA: Always #333333 text on #F6AB00) */
+    .btn-primary {
+      background-color: #F6AB00;
+      color: #333333;
+      font-weight: 700;
+      border: 2px solid #F6AB00;
+      border-radius: 4px;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-swiss);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .btn-primary:hover {
+      background-color: #D99600;
+      border-color: #D99600;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: #333333;
+      font-weight: 700;
+      border: 2px solid #333333;
+      border-radius: 4px;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-swiss);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .btn-secondary:hover {
+      background-color: #333333;
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* Swiss Interactive Card */
+    .swiss-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      position: relative;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .swiss-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background-color: #F6AB00;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.35s var(--ease-swiss);
+    }
+    .swiss-card:hover {
+      border-color: #333333;
+      box-shadow: inset 0 0 0 1px #333333;
+    }
+    .swiss-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Hero Circle Cutout */
+    .hero-circle-wrapper {
+      width: min(320px, 82vw);
+      height: min(320px, 82vw);
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #333333;
+      background-color: #FFFFFF;
+      position: relative;
+      z-index: 10;
+    }
+    @media (min-width: 768px) {
+      .hero-circle-wrapper {
+        width: 420px;
+        height: 420px;
+      }
+    }
+
+    /* Photo Zoom & Alumni Portrait Focus */
+    .photo-frame img {
+      transition: transform 0.5s var(--ease-swiss);
+    }
+    .photo-frame:hover img,
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+    .alumni-avatar {
+      object-fit: cover;
+      object-position: 50% 14%;
+    }
+
+    /* Custom Checkbox for Eligibility */
+    .elig-cb {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      min-width: 22px;
+      border: 2px solid #333333;
+      border-radius: 3px;
+      background-color: #FFFFFF;
+      margin-top: 3px;
+      cursor: pointer;
+      display: grid;
+      place-content: center;
+    }
+    .elig-cb:checked {
+      background-color: #F6AB00;
+    }
+    .elig-cb:checked::before {
+      content: '✓';
+      color: #333333;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 600ms var(--ease-swiss), transform 600ms var(--ease-swiss);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Tab Panel Animation */
+    .tab-panel {
+      display: none;
+    }
+    .tab-panel.is-active {
+      display: block;
+      animation: panelFade 0.35s var(--ease-swiss);
+    }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* FAQ Accordion */
+    .faq-answer-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s var(--ease-swiss);
+    }
+    .faq-item.is-open .faq-answer-wrap {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+    .faq-icon {
+      transition: transform 0.25s var(--ease-swiss), background-color 0.2s ease;
+    }
+    .faq-item.is-open .faq-icon {
+      background-color: #F6AB00;
+      transform: rotate(90deg);
+    }
+
+    /* Toast Notification */
+    .swiss-toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: #333333;
+      color: #FFFFFF;
+      border-left: 4px solid #F6AB00;
+      padding: 14px 20px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      z-index: 200;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s var(--ease-swiss);
+    }
+    .swiss-toast.is-shown {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .parallax-ring {
+        transform: none !important;
+      }
+      .btn-primary:hover, .btn-secondary:hover, .photo-frame:hover img, .gallery-item:hover img {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Banner -->
+  <div id="swiss-toast" class="swiss-toast" role="status" aria-live="polite"></div>
+
+  <!-- Top 3px Reading Progress Bar -->
+  <div id="reading-progress" class="fixed top-0 left-0 h-[3px] bg-accent z-50 transition-all duration-100" style="width: 0%;"></div>
+
+  <!-- Sticky Top Navbar (Height 72px) -->
+  <header class="sticky top-0 z-40 h-[72px] border-b border-borderSubtle" style="background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px);">
+    <div class="max-w-[1280px] mx-auto px-6 h-full flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.5" stroke="#333333" stroke-width="1.5" />
+          <circle cx="18" cy="18" r="10" fill="#F6AB00" />
+          <circle cx="18" cy="18" r="3" fill="#333333" />
+        </svg>
+        <div>
+          <div class="font-extrabold tracking-tight text-base md:text-lg text-charcoal leading-tight">2027 NXT Fresh｜海外班</div>
+          <div class="text-xs text-neutralGray hidden sm:block">溫世仁文教基金會・馬來西亞吉隆坡</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-charcoal" aria-label="主導覽列">
+        <a href="#features" class="hover:text-accentHover transition-colors">培育亮點</a>
+        <a href="#retrospective" class="hover:text-accentHover transition-colors">歷屆回顧</a>
+        <a href="#testimonials" class="hover:text-accentHover transition-colors">學長姐見證</a>
+        <a href="#toolkit" class="hover:text-accentHover transition-colors">徵選工具箱</a>
+        <a href="#journey" class="hover:text-accentHover transition-colors">時程與行程</a>
+        <a href="#faq" class="hover:text-accentHover transition-colors">補助與義務</a>
+        <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2 text-sm">
+          立即報名
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" aria-label="開啟選單" aria-expanded="false" class="lg:hidden p-2 border border-charcoal rounded-[4px] text-charcoal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b-2 border-charcoal px-6 py-5 space-y-3">
+      <a href="#features" class="block font-bold text-charcoal py-1.5 border-b border-borderSubtle mobile-nav-link">三大培育亮點</a>
+      <a href="#retrospective" class="block font-bold text-charcoal py-1.5 border-b border-borderSubtle mobile-nav-link">歷屆馬來西亞海外班回顧</a>
+      <a href="#testimonials" class="block font-bold text-charcoal py-1.5 border-b border-borderSubtle mobile-nav-link">海外班學長姐真實見證</a>
+      <a href="#toolkit" class="block font-bold text-charcoal py-1.5 border-b border-borderSubtle mobile-nav-link">徵選攻略與互動工具箱</a>
+      <a href="#journey" class="block font-bold text-charcoal py-1.5 border-b border-borderSubtle mobile-nav-link">徵選時程與吉隆坡 9 日行程</a>
+      <a href="#faq" class="block font-bold text-charcoal py-1.5 mobile-nav-link">補助規範與義務詳解</a>
+      <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary w-full py-3 text-center mt-2">
+        立即前往報名表單 →
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section class="relative overflow-hidden border-b border-borderSubtle">
+    <!-- Mobile Top 4px Accent Anchor -->
+    <div class="block md:hidden h-[4px] w-full bg-accent"></div>
+
+    <!-- Desktop Right Asymmetric Solid Yellow Color Block -->
+    <div class="hidden md:block absolute top-0 right-0 w-[38%] h-full bg-accent z-0" aria-hidden="true"></div>
+
+    <div class="max-w-[1280px] mx-auto px-6 py-14 md:py-24 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content (7 cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-surface border-l-4 border-accent text-charcoal caption-tag">
+            2020–2026 台灣班結訓學員專屬｜全英文實戰
+          </div>
+
+          <h1 class="hero-h1 text-charcoal">
+            啟航吉隆坡：<br>
+            與亞洲青年並肩，<br>
+            定義跨文化領導力
+          </h1>
+
+          <p class="text-base md:text-lg text-neutralGray max-w-xl leading-relaxed">
+            溫世仁文教基金會誠摯邀請 <strong class="text-charcoal">2020–2026 年「NXT Fresh 人才培育計畫」台灣班結訓學員</strong>挑戰報名 2027 年海外班！代表台灣與<strong class="text-charcoal">香港、新加坡及馬來西亞</strong>優秀青年組隊解題、擔任小組長，全額補助 9 天 8 夜實戰之旅。
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-4 text-base">
+              立即填寫報名表（3/21 截止）
+              <svg class="ml-2 w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#toolkit" class="btn-secondary px-8 py-4 text-base">
+              開啟徵選工具箱
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Cutout & Geometric Rings (5 cols) -->
+        <div class="lg:col-span-5 flex justify-center items-center relative">
+          <!-- Minimalist 1.5px SVG Concentric Rings (Desktop Parallax) -->
+          <svg id="parallax-ring" class="parallax-ring hidden md:block absolute w-[490px] h-[490px] pointer-events-none z-0" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+            <circle cx="250" cy="250" r="232" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 8" />
+            <circle cx="250" cy="250" r="246" stroke="#333333" stroke-width="1.5" />
+          </svg>
+
+          <!-- 1:1 Circle Cutout Image: Kuala Lumpur Petronas Twin Towers -->
+          <div class="relative">
+            <div class="hero-circle-wrapper">
+              <img
+                src="assets/hero-kl-towers.jpg"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x800/F8F9FA/333333?text=Kuala+Lumpur+2027';"
+                alt="馬來西亞吉隆坡國油雙峰塔地標實景"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <!-- Location & Date Badge -->
+            <div class="absolute -bottom-3 -left-2 md:bottom-4 md:-left-6 z-20 bg-charcoal text-white px-5 py-3.5 border-l-4 border-accent">
+              <div class="text-xs font-extrabold tracking-widest text-accent uppercase">KUALA LUMPUR, MALAYSIA</div>
+              <div class="text-sm md:text-base font-extrabold text-white mt-0.5">2027/7/17 (六) – 7/25 (二)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. KEY METRICS BAR -->
+  <section id="metrics-bar" class="border-b border-borderSubtle bg-white" aria-label="計畫核心指標">
+    <div class="max-w-[1280px] mx-auto px-6 py-12">
+      <div class="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-borderSubtle">
+        <div class="py-4 lg:py-2 lg:px-8 first:lg:pl-0">
+          <div class="caption-tag text-neutralGray mb-1">吉隆坡實體實戰</div>
+          <div class="text-3xl md:text-4xl font-extrabold text-charcoal flex items-center gap-1.5">
+            <span><span class="counter" data-target="9">0</span> 天 <span class="counter" data-target="8">0</span> 夜</span>
+            <span class="w-2 h-2 rounded-full bg-accent inline-block"></span>
+          </div>
+          <p class="text-sm text-neutralGray mt-1">7/17（六）– 7/25（二）</p>
+        </div>
+
+        <div class="py-4 lg:py-2 lg:px-8">
+          <div class="caption-tag text-neutralGray mb-1">跨文化團隊組成</div>
+          <div class="text-3xl md:text-4xl font-extrabold text-charcoal flex items-center gap-1.5">
+            <span><span class="counter" data-target="4">0</span> 國 / 地區</span>
+            <span class="w-2 h-2 rounded-full bg-accent inline-block"></span>
+          </div>
+          <p class="text-sm text-neutralGray mt-1">台灣、香港、新加坡、馬來西亞</p>
+        </div>
+
+        <div class="py-4 lg:py-2 lg:px-8">
+          <div class="caption-tag text-neutralGray mb-1">台灣學員錄取名額</div>
+          <div class="text-3xl md:text-4xl font-extrabold text-charcoal flex items-center gap-1.5">
+            <span>至多 <span class="counter" data-target="5">0</span> 名</span>
+            <span class="w-2 h-2 rounded-full bg-accent inline-block"></span>
+          </div>
+          <p class="text-sm text-neutralGray mt-1">另增列 1–2 名候補學員</p>
+        </div>
+
+        <div class="py-4 lg:py-2 lg:px-8">
+          <div class="caption-tag text-neutralGray mb-1">基金會全額補助</div>
+          <div class="text-3xl md:text-4xl font-extrabold text-charcoal flex items-center gap-1.5">
+            <span><span class="counter" data-target="100">0</span>% 贊助</span>
+            <span class="w-2 h-2 rounded-full bg-accent inline-block"></span>
+          </div>
+          <p class="text-sm text-neutralGray mt-1">機票、雙人住宿、午早餐及交通</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CORE FEATURES GRID -->
+  <section id="features" class="section-spacing bg-white border-b border-borderSubtle">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="max-w-2xl mb-14 reveal">
+        <div class="caption-tag text-charcoal mb-3 flex items-center gap-2">
+          <span class="w-3 h-3 bg-accent inline-block"></span>
+          PROGRAM OBJECTIVES
+        </div>
+        <h2 class="section-h2 text-charcoal">三大核心培育目標，打造跨國實戰競爭力</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <article class="swiss-card flex flex-col reveal">
+          <div class="photo-frame h-52 overflow-hidden border-b border-borderSubtle relative bg-surface">
+            <img
+              src="assets/workshop-01.jpg"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x400/F8F9FA/333333?text=Workshop+01';"
+              alt="歷屆海外班實戰工作坊業師引導解題"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">01 / 實務解題</span>
+          </div>
+          <div class="p-8 flex-1">
+            <div class="caption-tag text-neutralGray mb-2">CAREER ANCHOR</div>
+            <h3 class="card-h3 text-charcoal mb-3">深化實務能力，定錨職涯發展</h3>
+            <p class="text-neutralGray text-base">
+              透過 4C 線上課程、PBL 線上工作坊與企業真實議題提案任務，在業師方法引導與模擬職場高壓情境中驗證專業能力，找出最適合自己的職涯角色。
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="swiss-card flex flex-col reveal">
+          <div class="photo-frame h-52 overflow-hidden border-b border-borderSubtle relative bg-surface">
+            <img
+              src="assets/teamwork-02.jpg"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x400/F8F9FA/333333?text=Teamwork+02';"
+              alt="歷屆海外班跨國青年團隊合作課程"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">02 / 跨文化領導</span>
+          </div>
+          <div class="p-8 flex-1">
+            <div class="caption-tag text-neutralGray mb-2">GLOBAL LEADERSHIP</div>
+            <h3 class="card-h3 text-charcoal mb-3">拓展全球視野，培育跨文化領導力</h3>
+            <p class="text-neutralGray text-base">
+              赴馬來西亞吉隆坡參與文化體驗、企業參訪與課程交流，並擔任小組長帶領台、港、星、馬多元背景夥伴完成任務，累積全英文跨國協作實績。
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="swiss-card flex flex-col reveal">
+          <div class="photo-frame h-52 overflow-hidden border-b border-borderSubtle relative bg-surface">
+            <img
+              src="assets/workshop-03.jpg"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x400/F8F9FA/333333?text=Workshop+03';"
+              alt="歷屆溫世仁文教基金會跨屆社群連結"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">03 / 公益回饋</span>
+          </div>
+          <div class="p-8 flex-1">
+            <div class="caption-tag text-neutralGray mb-2">SOCIAL IMPACT</div>
+            <h3 class="card-h3 text-charcoal mb-3">實踐公益回饋，延續社會影響力</h3>
+            <p class="text-neutralGray text-base">
+              秉持取之於社會、用之於社會精神，完訓返台後承諾回饋基金會 40 小時公益服務時數，將海外學習收穫轉化為溫叨社群養分。
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RETROSPECTIVE GALLERY: 歷屆馬來西亞海外班精彩回顧 (17 Photos across 4 Categories) -->
+  <section id="retrospective" class="section-spacing bg-surface border-b border-borderSubtle">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6 reveal">
+        <div>
+          <div class="caption-tag text-charcoal mb-3 flex items-center gap-2">
+            <span class="w-3 h-3 bg-accent inline-block"></span>
+            PREVIOUS COHORT RETROSPECTIVE
+          </div>
+          <h2 class="section-h2 text-charcoal">歷屆馬來西亞海外班精彩回顧</h2>
+          <p class="text-neutralGray mt-2 max-w-2xl">
+            回顧基金會過往帶領台灣結訓學員前往馬來西亞辦理海外班的珍貴紀實——涵蓋工作坊共創、報紙高塔與承重橋團隊挑戰、Pos Malaysia 與 CloudMile 企業參訪，以及皇家雪蘭莪、黑風洞與南洋美食探索。點擊任一照片可放大檢視完整故事。
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter Buttons -->
+        <div id="gallery-filters" class="flex flex-wrap gap-2 shrink-0" role="group" aria-label="篩選歷屆活動回顧類別">
+          <button type="button" class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-charcoal text-white border border-charcoal" data-filter="all">全部回顧 (17)</button>
+          <button type="button" class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="workshop">工作坊紀實 (4)</button>
+          <button type="button" class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="teamwork">團隊合作課程 (6)</button>
+          <button type="button" class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="enterprise">企業參訪回顧 (2)</button>
+          <button type="button" class="gallery-filter px-4 py-2 text-xs md:text-sm font-bold bg-white text-charcoal border border-charcoal hover:bg-accent" data-filter="culture">文化體驗足跡 (5)</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Photo Grid (Rendered by JS) -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-6 reveal"></div>
+    </div>
+  </section>
+
+  <!-- 5. ALUMNI TESTIMONIALS: 海外班學長姐真實見證 (5 Alumni) -->
+  <section id="testimonials" class="section-spacing bg-white border-b border-borderSubtle">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6 reveal">
+        <div>
+          <div class="caption-tag text-charcoal mb-3 flex items-center gap-2">
+            <span class="w-3 h-3 bg-accent inline-block"></span>
+            ALUMNI TESTIMONIALS
+          </div>
+          <h2 class="section-h2 text-charcoal">海外班學長姐真實見證</h2>
+          <p class="text-neutralGray mt-2 max-w-2xl">
+            聽聽曾代表台灣前往馬來西亞參加海外班的五位結訓學長姐，如何從全英文表達、跨國小組協作與企業文化參訪中突破自我框架。
+          </p>
+        </div>
+      </div>
+
+      <!-- Top Row: 3 Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+        <!-- 1. 吳玟璇 -->
+        <article class="swiss-card p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-charcoal shrink-0 bg-surface">
+                <img
+                  src="assets/alumni-wu.jpg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/200x200/F6AB00/333333?text=吳玟璇';"
+                  alt="歷屆海外班學員 吳玟璇"
+                  class="w-full h-full alumni-avatar"
+                />
+              </div>
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-surface border border-borderSubtle text-xs font-bold text-neutralGray mb-1">01 / 跨文化溝通</span>
+                <h3 class="text-xl font-extrabold text-charcoal">吳玟璇</h3>
+                <p class="text-xs font-bold text-neutralGray mt-0.5">從不敢開口到自信表達，找回跨文化溝通的成就感</p>
+              </div>
+            </div>
+
+            <blockquote class="bg-surface border-l-4 border-accent p-4 mb-5 text-sm font-bold text-charcoal leading-relaxed">
+              「這不只是單純的跨國交流，更是一場自我突破、視野開拓與價值重塑的旅程。」
+            </blockquote>
+
+            <p class="text-sm text-neutralGray leading-relaxed">
+              平常生活很少有機會使用英文對話，但這趟旅程讓我鼓起勇氣與馬來西亞學員全英文交流。從一開始的緊張，到後來能順暢傳達觀點、看見對方點頭理解的那一刻，讓我獲得極大的自信與成就感。透過三天全英工作坊的角色互換挑戰與企業參訪，我不僅學會換位思考與跨文化協作，更深刻體會到溝通表達與自我認知是未來職場不可或缺的核心能力。
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. 林柏丞 -->
+        <article class="swiss-card p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-charcoal shrink-0 bg-surface">
+                <img
+                  src="assets/alumni-lin.jpg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/200x200/F6AB00/333333?text=林柏丞';"
+                  alt="歷屆海外班學員 林柏丞"
+                  class="w-full h-full alumni-avatar"
+                />
+              </div>
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-surface border border-borderSubtle text-xs font-bold text-neutralGray mb-1">02 / 團隊協作真諦</span>
+                <h3 class="text-xl font-extrabold text-charcoal">林柏丞</h3>
+                <p class="text-xs font-bold text-neutralGray mt-0.5">跳脫舒適圈的一面鏡子，看見自我盲點與團隊協作真諦</p>
+              </div>
+            </div>
+
+            <blockquote class="bg-surface border-l-4 border-accent p-4 mb-5 text-sm font-bold text-charcoal leading-relaxed">
+              「唯有勇敢跳脫舒適圈，才有機會看見自己的潛能；每一天都像是一面鏡子，映照出未曾注意到的盲點與可能性。」
+            </blockquote>
+
+            <p class="text-sm text-neutralGray leading-relaxed">
+              從一開始抱著「試試看」的心態遞出申請書，到二審英文面試全力以赴，這趟旅程徹底改變了我對團隊合作的認知。在建高塔與承重橋的靜音挑戰中，我體會到單向指令容易產生挫折，唯有清晰的討論框架與雙向回饋才能發揮最大戰力。參訪雙威大學與 POS Malaysia 更讓我驚艷於「科技×永續×以人為本」的企業文化，為我未來的產學與顧問職涯注入滿滿養分。
+            </p>
+          </div>
+        </article>
+
+        <!-- 3. 鄭雅竹 -->
+        <article class="swiss-card p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-charcoal shrink-0 bg-surface">
+                <img
+                  src="assets/alumni-zheng.jpg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/200x200/F6AB00/333333?text=鄭雅竹';"
+                  alt="歷屆海外班學員 鄭雅竹"
+                  class="w-full h-full alumni-avatar"
+                />
+              </div>
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-surface border border-borderSubtle text-xs font-bold text-neutralGray mb-1">03 / 國際視野與管理</span>
+                <h3 class="text-xl font-extrabold text-charcoal">鄭雅竹</h3>
+                <p class="text-xs font-bold text-neutralGray mt-0.5">見證多語環境與同齡人的衝勁，點燃不再安於現狀的決心</p>
+              </div>
+            </div>
+
+            <blockquote class="bg-surface border-l-4 border-accent p-4 mb-5 text-sm font-bold text-charcoal leading-relaxed">
+              「世界真的很大，每個人都在自己的專業領域閃閃發光；這趟旅程讓我意識到，我也該勇敢走出屬於自己的道路。」
+            </blockquote>
+
+            <p class="text-sm text-neutralGray leading-relaxed">
+              馬來西亞學員在課堂上勇於提問、不怕犯錯的主動性，以及流利切換多國語言的國際視野，帶給我極大的震撼，也讓我反思過去是否過得太安逸。在領導力挑戰中臨時擔任 Leader 的衝擊，讓我明白想成為優秀的管理者，除了執行力，更需要換位思考與臨場應變。回台後，我不再退縮在沉默裡，而是更堅定地強化英文與管理思維，朝更具挑戰的職涯目標前進。
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Bottom Row: 2 Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- 4. 沈于暄 -->
+        <article class="swiss-card p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-charcoal shrink-0 bg-surface">
+                <img
+                  src="assets/alumni-shen.jpg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/200x200/F6AB00/333333?text=沈于暄';"
+                  alt="歷屆海外班學員 沈于暄"
+                  class="w-full h-full alumni-avatar"
+                />
+              </div>
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-surface border border-borderSubtle text-xs font-bold text-neutralGray mb-1">04 / 做中學的勇氣</span>
+                <h3 class="text-xl font-extrabold text-charcoal">沈于暄</h3>
+                <p class="text-xs font-bold text-neutralGray mt-0.5">跨越八年的緣分延續，將世界與做中學的勇氣帶回教室</p>
+              </div>
+            </div>
+
+            <blockquote class="bg-surface border-l-4 border-accent p-4 mb-5 text-sm font-bold text-charcoal leading-relaxed">
+              「特別喜歡與馬來西亞青年互動的機會，憑藉大家所能表達自我的方式，超越了語言，更多的是願意敞開心胸接納彼此的熱情。」
+            </blockquote>
+
+            <p class="text-sm text-neutralGray leading-relaxed">
+              2017 年我曾因見習踏上創辦人溫世仁先生設立的檳吉臺校，八年後有幸再次跟著基金會飛往吉隆坡，這份緣分讓我倍感感恩。在工作坊裡，我們一起經歷建塔與橋梁的試錯，甚至在團隊討論中提出「慶賀失敗」的勇氣，這一切都仰賴跨文化夥伴營造的支持氛圍。身為教育工作者，這趟做中學的旅程開拓了我對未來教室與創業生態的想像，我也期許自己將這份課本以外的世界風景帶進教室，傳遞給更多學生。
+            </p>
+          </div>
+        </article>
+
+        <!-- 5. 蔡佩璇 -->
+        <article class="swiss-card p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-charcoal shrink-0 bg-surface">
+                <img
+                  src="assets/alumni-tsai.jpg"
+                  onerror="this.onerror=null;this.src='https://placehold.co/200x200/F6AB00/333333?text=蔡佩璇';"
+                  alt="歷屆海外班學員 蔡佩璇"
+                  class="w-full h-full alumni-avatar"
+                />
+              </div>
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-surface border border-borderSubtle text-xs font-bold text-neutralGray mb-1">05 / 企業與文化探索</span>
+                <h3 class="text-xl font-extrabold text-charcoal">蔡佩璇</h3>
+                <p class="text-xs font-bold text-neutralGray mt-0.5">從企業參訪到文化探索，最難忘的夏日跨國學習回憶</p>
+              </div>
+            </div>
+
+            <blockquote class="bg-surface border-l-4 border-accent p-4 mb-5 text-sm font-bold text-charcoal leading-relaxed">
+              「從企業參訪的安排、文化體驗所留在心中的感受，還有在地美食與夥伴陪伴，成為我這個夏天最好的回憶。」
+            </blockquote>
+
+            <p class="text-sm text-neutralGray leading-relaxed">
+              這次有幸入選馬來西亞組，跟著團隊走進 Aquaria KLCC、皇家雪蘭莪錫蠟館、黑風洞與鬼仔巷，並深入參訪 eLearningMinds 與雙威大學。在密集的團體工作坊與小組互動中，我們不僅紀錄下許多跨國交流的珍貴瞬間，也在文化體驗與企業實地觀察中收穫滿滿，是一段充實又令人難忘的跨國職場培訓之旅。
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. INTERACTIVE SELECTION TOOLKIT -->
+  <section id="toolkit" class="section-spacing bg-surface border-b border-borderSubtle">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6 reveal">
+        <div>
+          <div class="caption-tag text-charcoal mb-3 flex items-center gap-2">
+            <span class="w-3 h-3 bg-accent inline-block"></span>
+            SELECTION &amp; PROPOSAL TOOLKIT
+          </div>
+          <h2 class="section-h2 text-charcoal">徵選攻略與申請互動工具箱</h2>
+        </div>
+        <p class="text-neutralGray max-w-lg">
+          切換下方頁籤，30 秒自我檢核報名資格、一鍵生成標準 PDF 計畫書檔名、掌握初審與複審評分比重，並挑選 40 小時溫叨社群回饋任務靈感。
+        </p>
+      </div>
+
+      <!-- Tabs Navigation -->
+      <div class="flex flex-wrap gap-2 border-b border-borderSubtle pb-4 mb-9" role="tablist" aria-label="徵選工具分類">
+        <button type="button" class="tab-btn px-5 py-3 text-sm font-bold rounded-[4px] bg-accent text-charcoal border border-accent" role="tab" aria-selected="true" data-tab="tab-elig">
+          01 / 30秒報名資格快篩
+        </button>
+        <button type="button" class="tab-btn px-5 py-3 text-sm font-bold rounded-[4px] bg-white text-charcoal border border-borderSubtle hover:border-charcoal" role="tab" aria-selected="false" data-tab="tab-proposal">
+          02 / 計畫書檔名生成器 ＆ 評分權重
+        </button>
+        <button type="button" class="tab-btn px-5 py-3 text-sm font-bold rounded-[4px] bg-white text-charcoal border border-borderSubtle hover:border-charcoal" role="tab" aria-selected="false" data-tab="tab-tasks">
+          03 / 40小時溫叨回饋靈感庫
+        </button>
+      </div>
+
+      <!-- TAB 1: 30s Eligibility Checker -->
+      <div id="tab-elig" class="tab-panel is-active" role="tabpanel">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-3.5">
+            <label class="flex items-start gap-4 bg-white border border-borderSubtle hover:border-charcoal p-5 cursor-pointer transition-colors">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong class="text-charcoal text-base">1. 台灣班結訓學員身分資格</strong>
+                <p class="text-sm text-neutralGray mt-1">
+                  為 2020–2026 NXT Fresh 計畫結訓學員（優先遴選未參加過海外班課程之結訓學員；曾參加過海外班者，若經複審取得初步錄取資格後，須扣抵 3 點溫叨社群積分方可成為正式學員）。
+                </p>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-4 bg-white border border-borderSubtle hover:border-charcoal p-5 cursor-pointer transition-colors">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong class="text-charcoal text-base">2. 全英文實戰溝通能力</strong>
+                <p class="text-sm text-neutralGray mt-1">
+                  海外班課程採全英文方式進行，具備良好英語表達、溝通及書寫能力，能與馬、星、港學員深度協作。
+                </p>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-4 bg-white border border-borderSubtle hover:border-charcoal p-5 cursor-pointer transition-colors">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong class="text-charcoal text-base">3. 跨文化經驗分享與領導協作意願</strong>
+                <p class="text-sm text-neutralGray mt-1">
+                  願意分享個人過往參與計畫經驗，並擔任小組長積極與海外班學員互動及共同完成企業實務任務。
+                </p>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-4 bg-white border border-borderSubtle hover:border-charcoal p-5 cursor-pointer transition-colors">
+              <input type="checkbox" class="elig-cb" />
+              <div>
+                <strong class="text-charcoal text-base">4. 承諾履行錄取後相關義務</strong>
+                <p class="text-sm text-neutralGray mt-1">
+                  願意配合繳交 8,000 元保證金、全程參與 4C 與 PBL 線上培訓及行前會議，並於返台後完成 3 篇公開社群貼文、1,000 字圖文報告及 40 小時公益服務。
+                </p>
+              </div>
+            </label>
+          </div>
+
+          <div id="elig-status-card" class="lg:col-span-5 bg-white border border-borderSubtle p-8 transition-colors">
+            <span class="caption-tag text-charcoal">ELIGIBILITY CHECK</span>
+            <h3 class="card-h3 text-charcoal mt-2" id="elig-status-title">請勾選左側 4 項報名條件</h3>
+            <div class="w-full h-2.5 bg-surface border border-borderSubtle my-5 overflow-hidden">
+              <div id="elig-progress-fill" class="h-full bg-accent transition-all duration-300" style="width: 0%;"></div>
+            </div>
+            <p class="text-sm text-charcoal mb-6">
+              目前完成進度：<strong id="elig-count-text">0 / 4 項</strong>。全部確認後將為您解鎖報名直通按鈕。
+            </p>
+            <a id="elig-cta-btn" href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-secondary w-full py-3.5 text-sm">
+              前往填寫線上報名表單 →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Proposal Filename Generator & Scoring Weights -->
+      <div id="tab-proposal" class="tab-panel" role="tabpanel">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Filename Generator -->
+          <div class="lg:col-span-5 bg-white border border-borderSubtle border-t-4 border-t-accent p-8">
+            <span class="caption-tag text-neutralGray">PDF SUBMISSION HELPER</span>
+            <h3 class="card-h3 text-charcoal mt-2">計畫書檔名一鍵生成器</h3>
+            <p class="text-sm text-neutralGray mt-2">
+              報名表單送出後，請於 <strong class="text-charcoal">3月28日（日）23:59 前</strong>將單一 PDF 檔案 Email 至官方信箱，準時提交即可獲得 <strong class="text-charcoal">1 點溫叨社群積分</strong>。
+            </p>
+
+            <div class="mt-5">
+              <label for="input-fullname" class="block text-xs font-bold text-charcoal mb-1.5">完整姓名</label>
+              <input type="text" id="input-fullname" class="w-full px-3.5 py-2.5 border border-borderSubtle rounded-[4px] bg-surface text-sm text-charcoal focus:bg-white focus:border-charcoal" placeholder="溫世仁" />
+            </div>
+
+            <div class="mt-4">
+              <label for="input-date" class="block text-xs font-bold text-charcoal mb-1.5">繳交日期（YYYYMMDD）</label>
+              <input type="text" id="input-date" class="w-full px-3.5 py-2.5 border border-borderSubtle rounded-[4px] bg-surface text-sm text-charcoal focus:bg-white focus:border-charcoal" value="20270325" maxlength="8" />
+            </div>
+
+            <div class="mt-5 p-4 bg-surface border border-charcoal font-mono font-bold text-sm text-charcoal break-all" id="generated-filename">
+              2027海外班計畫書_溫世仁_20270325.pdf
+            </div>
+
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button type="button" id="copy-filename-btn" class="btn-primary py-3 px-4 text-xs">
+                一鍵複製檔名
+              </button>
+              <button type="button" id="copy-email-btn" class="btn-secondary py-3 px-4 text-xs">
+                複製收件信箱
+              </button>
+            </div>
+            <p class="text-xs text-neutralGray mt-3">
+              收件信箱：<strong class="text-charcoal">nxtfresh@saylingwen.org</strong>
+            </p>
+          </div>
+
+          <!-- Right: Scoring Weights Breakdown -->
+          <div class="lg:col-span-7 bg-white border border-borderSubtle p-8">
+            <div class="text-xs font-bold tracking-wider uppercase text-neutralGray pb-2 mb-4 border-b border-borderSubtle">
+              初審書面評選標準（依成績擇優錄取至多前 12 名進複審）
+            </div>
+
+            <div class="space-y-4 mb-8">
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>1. 自我提名 <span class="font-normal text-xs text-neutralGray">（500字以上：自介、參與動機、返台分享規劃）</span></span>
+                  <span>35%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-accent" style="width: 35%;"></div></div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>2. 回饋溫叨社群承諾 <span class="font-normal text-xs text-neutralGray">（500字以上：具體行動與帶動校友規劃）</span></span>
+                  <span>25%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-accent" style="width: 25%;"></div></div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>3. 背景知識整理 <span class="font-normal text-xs text-neutralGray">（500字以上：馬來西亞文化及就業市場理解）</span></span>
+                  <span>25%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-accent" style="width: 25%;"></div></div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>4. 英文能力證明文件 <span class="font-normal text-xs text-neutralGray">（近三年 TOEIC / IELTS / TOEFL 等，無可免附）</span></span>
+                  <span>15%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-accent" style="width: 15%;"></div></div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>加分項目 <span class="font-normal text-xs text-neutralGray">（學生領袖、產業社群活躍或個人品牌證明，無可免附）</span></span>
+                  <span>額外 +10%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-charcoal" style="width: 10%;"></div></div>
+              </div>
+            </div>
+
+            <div class="text-xs font-bold tracking-wider uppercase text-neutralGray pb-2 mb-4 border-b border-borderSubtle">
+              複審面試評選標準（擇優錄取至多 5 名正取、1–2 名備取）
+            </div>
+
+            <div class="space-y-4 mb-4">
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>英文能力（英文面談）<span class="font-normal text-xs text-neutralGray">（詞彙靈活度、互動自信、口語流暢與邏輯清晰度）</span></span>
+                  <span>60%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-accent" style="width: 60%;"></div></div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline text-sm font-bold text-charcoal mb-1.5">
+                  <span>參與認知度（中文面談）<span class="font-normal text-xs text-neutralGray">（動機真誠度、議題理解、過往問題解決實例）</span></span>
+                  <span>40%</span>
+                </div>
+                <div class="w-full h-2.5 bg-surface border border-borderSubtle"><div class="h-full bg-charcoal" style="width: 40%;"></div></div>
+              </div>
+            </div>
+
+            <p class="text-xs text-neutralGray bg-surface p-3.5 border-l-4 border-charcoal leading-relaxed">
+              <strong class="text-charcoal">情境面試說明：</strong>考量本屆海外班採企業實務出題機制，複審亦包含個案分析與團體討論，全面評估問題解決與團隊領導潛力。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Appendix 1 Task Bank -->
+      <div id="tab-tasks" class="tab-panel" role="tabpanel">
+        <div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="篩選回饋任務類別">
+          <button type="button" class="filter-pill px-4 py-2 text-xs font-bold rounded-[4px] bg-charcoal text-white border border-charcoal" data-cat="all">全部領域 (11)</button>
+          <button type="button" class="filter-pill px-4 py-2 text-xs font-bold rounded-[4px] bg-white text-charcoal border border-borderSubtle hover:border-charcoal" data-cat="計畫推廣">計畫推廣</button>
+          <button type="button" class="filter-pill px-4 py-2 text-xs font-bold rounded-[4px] bg-white text-charcoal border border-borderSubtle hover:border-charcoal" data-cat="社群策劃">社群策劃</button>
+          <button type="button" class="filter-pill px-4 py-2 text-xs font-bold rounded-[4px] bg-white text-charcoal border border-borderSubtle hover:border-charcoal" data-cat="志願導師">志願導師</button>
+          <button type="button" class="filter-pill px-4 py-2 text-xs font-bold rounded-[4px] bg-white text-charcoal border border-borderSubtle hover:border-charcoal" data-cat="企業媒合">企業媒合</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+          <div id="tasks-grid" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+
+          <aside class="lg:col-span-4 bg-white border border-charcoal p-6 lg:sticky lg:top-24" aria-label="已選回饋任務草稿清單">
+            <span class="caption-tag text-neutralGray">PROPOSAL DRAFT LIST</span>
+            <h3 class="card-h3 text-charcoal mt-1">我的 40 小時回饋靈感</h3>
+            <p class="text-xs text-neutralGray mt-1.5">
+              點擊左側卡片加入清單，一鍵複製作為撰寫「500字以上回饋承諾」的素材。
+            </p>
+            <div id="draft-list" class="my-4 space-y-2.5 max-h-72 overflow-y-auto">
+              <p class="text-xs text-neutralGray py-4">尚未挑選任務卡片。</p>
+            </div>
+            <button type="button" id="copy-draft-btn" class="btn-primary w-full py-3 px-4 text-xs">
+              一鍵複製已選靈感清單
+            </button>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SPLIT SHOWCASE: TIMELINE & 9-DAY KL EXPLORER (50% WHITE / 50% YELLOW) -->
+  <section id="journey" class="grid grid-cols-1 md:grid-cols-2 border-b border-borderSubtle" aria-label="徵選培育時程與吉隆坡九日行程">
+    <!-- Left 50% Pure White: Selection & 3-Stage Training Milestones -->
+    <div class="bg-white py-16 px-6 lg:py-24 lg:pr-14 lg:pl-10 flex justify-end">
+      <div class="w-full max-w-[580px] reveal">
+        <span class="caption-tag text-neutralGray">TIMELINE &amp; MILESTONES</span>
+        <h2 class="section-h2 text-charcoal mt-2">徵選時程與三階段培育</h2>
+        <p class="text-neutralGray mt-3">
+          從線上申請、雙語複審到線上基礎培訓，循序漸進備戰馬來西亞吉隆坡實戰工作坊。
+        </p>
+
+        <div class="mt-8 border-l-2 border-charcoal pl-6 space-y-6">
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">3月2日（二）– 3月21日（日）23:59 止</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">線上報名表單填寫</div>
+            <div class="text-sm text-neutralGray mt-0.5">填寫個人基本資料，一旦送出後未來即無法再做任何更動。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-accent border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray flex flex-wrap items-center gap-2">
+              <span>3月2日（二）– 3月28日（日）23:59 止</span>
+              <span class="px-2 py-0.5 bg-accent text-charcoal text-[11px] font-extrabold rounded-[3px]">準時提交贈 1 點積分</span>
+            </div>
+            <div class="text-base font-bold text-charcoal mt-0.5">初審 PDF 計畫書 Email 繳交</div>
+            <div class="text-sm text-neutralGray mt-0.5">寄至 nxtfresh@saylingwen.org，以本會信箱收件時間為主，逾時不採計。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">4月16日（五）</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">初審通過公告</div>
+            <div class="text-sm text-neutralGray mt-0.5">依初審成績排序，擇優錄取至多前 12 位學員進入複審。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-accent border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">4月24日（六）09:30 – 16:30（請預留時段）</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">實體複審面試</div>
+            <div class="text-sm text-neutralGray mt-0.5">地點：溫世仁文教基金會（台北市樂群二路 267 號 7 樓）。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">4月28日（三）</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">初步錄取公告</div>
+            <div class="text-sm text-neutralGray mt-0.5">擇優錄取至多前 5 位正取學員，另增列 1–2 位候補學員。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">5月12日（五）– 6月13日（日）</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">基礎培育｜4C 線上課程</div>
+            <div class="text-sm text-neutralGray mt-0.5">於數位學習平台自主學習職場基礎態度、能力與價值創造。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">5月19日、5月26日、6月2日（三）18:30 – 21:30</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">基礎培育｜PBL 線上工作坊（須全程參與）</div>
+            <div class="text-sm text-neutralGray mt-0.5">於 Teams 會議室進行，學習理解企業痛點並系統化轉化為商業方案。</div>
+          </div>
+
+          <div class="relative">
+            <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-accent border-2 border-charcoal"></span>
+            <div class="text-xs font-bold text-neutralGray">7月17日（六）– 7月25日（二）共計 9 天 8 夜</div>
+            <div class="text-base font-bold text-charcoal mt-0.5">進階培育｜馬來西亞吉隆坡實戰工作坊</div>
+            <div class="text-sm text-neutralGray mt-0.5">跨國組隊完成企業議題分析、使用者洞察、方案設計與最終提案發表。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right 50% Vibrant Yellow (#F6AB00 with #333333 high-contrast text) -->
+    <div class="bg-accent text-charcoal py-16 px-6 lg:py-24 lg:pl-14 lg:pr-10 flex justify-start">
+      <div class="w-full max-w-[580px] reveal">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div>
+            <span class="caption-tag text-charcoal">9 DAYS 8 NIGHTS IN KUALA LUMPUR</span>
+            <h2 class="section-h2 text-charcoal mt-1.5">吉隆坡 9 日實戰行程</h2>
+          </div>
+          <button type="button" id="toggle-all-days-btn" class="bg-charcoal text-white rounded-[4px] px-3.5 py-2 text-xs font-bold cursor-pointer hover:opacity-90">
+            檢視完整 9 日總表
+          </button>
+        </div>
+
+        <div class="bg-white/90 text-charcoal border-l-4 border-charcoal p-4 text-sm leading-relaxed mb-6">
+          <strong>四國會師節點提醒：</strong>Day 1 至 Day 2 下午活動<strong>僅安排台灣學員參與</strong>；海外學員（香港、新加坡、馬來西亞）將於 <strong>Day 2 晚上起</strong>正式加入至 Day 9 之課程與活動。（實際行程以行前會議通知為準）
+        </div>
+
+        <!-- Single Day Selector -->
+        <div id="single-day-explorer">
+          <div class="grid grid-cols-3 sm:grid-cols-5 gap-2 mb-5" id="day-pills-grid"></div>
+          <div class="bg-white text-charcoal border-2 border-charcoal p-7" id="day-detail-card"></div>
+        </div>
+
+        <!-- Full 9-Day Summary List -->
+        <div id="all-days-summary" class="hidden flex-col gap-2.5 max-h-[480px] overflow-y-auto pr-1"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. PARTNER BAR + TWO-COLUMN FAQ ACCORDION -->
+  <div class="bg-surface border-b border-borderSubtle py-9">
+    <div class="max-w-[1280px] mx-auto px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 text-neutralGray">
+      <div class="font-bold text-sm tracking-wide">
+        主辦單位｜財團法人溫世仁文教基金會 SAYLING WEN CULTURAL &amp; EDUCATIONAL FOUNDATION
+      </div>
+      <div class="flex flex-wrap items-center gap-3 text-xs font-bold tracking-widest uppercase">
+        <span>參與地區：</span>
+        <span>TAIWAN</span>
+        <span>・</span>
+        <span>HONG KONG</span>
+        <span>・</span>
+        <span>SINGAPORE</span>
+        <span>・</span>
+        <span>MALAYSIA</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="faq" class="section-spacing bg-white">
+    <div class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-5 reveal">
+        <span class="caption-tag text-neutralGray">SUBSIDY &amp; OBLIGATIONS</span>
+        <h2 class="section-h2 text-charcoal mt-2.5">補助規範與錄取義務詳解</h2>
+        <p class="text-neutralGray mt-4 leading-relaxed">
+          基金會提供完整海外學習旅費與食宿支持，同時期許正式學員秉持承諾完成線上培訓、返台分享與 40 小時公益回饋。點擊右側問題展開完整條文說明。
+        </p>
+      </div>
+
+      <div class="lg:col-span-7 border-t border-borderSubtle reveal">
+        <!-- FAQ 1 -->
+        <div class="faq-item is-open border-b border-borderSubtle">
+          <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between gap-5 text-left text-charcoal cursor-pointer" aria-expanded="true">
+            <span class="text-base md:text-lg font-bold">1. 基金會全額補助包含哪些項目？</span>
+            <span class="faq-icon w-7 h-7 min-w-[28px] border border-charcoal flex items-center justify-center font-bold text-lg" aria-hidden="true">−</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="pb-6 text-sm text-neutralGray leading-relaxed">
+                本會僅補助活動期間所需費用（不包含個人旅遊及相關衍生花費），包含以下四大項目：
+                <ul class="list-disc pl-5 mt-2 space-y-1.5">
+                  <li>馬來西亞－台灣來回經濟艙機票（含行李托運）。</li>
+                  <li>馬來西亞旅館住宿（含早餐），兩人雙床型（依性別分開）。</li>
+                  <li>馬來西亞活動期間（Day 2 – Day 8）午餐。</li>
+                  <li>馬來西亞當地機場－住宿、文化體驗、企業參訪地點間之交通費用（依實際情況為主）。</li>
+                </ul>
+                <p class="mt-3"><strong class="text-charcoal">※ 規範提醒：</strong>所有內容均依本會安排，包含航班日期及行程（團進團出）、住宿地點等，無法接受任何加價升等房間或航班、更動住宿及航班日期等個人要求。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item border-b border-borderSubtle">
+          <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between gap-5 text-left text-charcoal cursor-pointer" aria-expanded="false">
+            <span class="text-base md:text-lg font-bold">2. 錄取後 8,000 元保證金如何繳交與退還？</span>
+            <span class="faq-icon w-7 h-7 min-w-[28px] border border-charcoal flex items-center justify-center font-bold text-lg" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="pb-6 text-sm text-neutralGray leading-relaxed">
+                每位初步錄取學員均需於指定日期前回覆確認參與並繳交<strong class="text-charcoal">新台幣 8,000 元保證金</strong>（未能於指定日期前繳交則失去錄取資格並遞延候補學員）。一旦確認參與並繳交保證金即成為正式學員，本會將立即支付相關費用。
+                <ul class="list-disc pl-5 mt-2 space-y-1.5">
+                  <li><strong class="text-charcoal">退還條件：</strong>本會將於學員完整參與活動，且完成返台 3 篇社群心得與 1,000 字圖文報告後於指定日期返還保證金。</li>
+                  <li><strong class="text-charcoal">不予退還：</strong>若日後因個人因素（含生病、臨時事故等其他非本會所致之原因）取消參與或無完整參與活動至返台者，恕不退還保證金。</li>
+                  <li><strong class="text-charcoal">不可抗力：</strong>若活動因天災、戰爭、特殊傳染性疾病等不可抗力因素取消，本會將退還保證金。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item border-b border-borderSubtle">
+          <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between gap-5 text-left text-charcoal cursor-pointer" aria-expanded="false">
+            <span class="text-base md:text-lg font-bold">3. 錄取後必須參與哪些線上培訓與行前會議？</span>
+            <span class="faq-icon w-7 h-7 min-w-[28px] border border-charcoal flex items-center justify-center font-bold text-lg" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="pb-6 text-sm text-neutralGray leading-relaxed">
+                每位正式學員均需加入各班別 LINE 群組、配合預備前置作業與當地活動協助，並全程參與以下線上會議：
+                <ul class="list-disc pl-5 mt-2 space-y-1.5">
+                  <li><strong class="text-charcoal">線上工作坊日期：</strong>5月19日（三）、5月26日（三）、6月2日（三）晚間 18:30 – 21:30。</li>
+                  <li><strong class="text-charcoal">線上行前會議日期：</strong>預計於 6月21日（一）至 6月25日（五）中午 12:00 – 13:00，屆時將於 LINE 群組中調查全體可以參與的時間。</li>
+                </ul>
+                <p class="mt-3">另本會將提供每位正式學員「錄取參與證明」，以作為向學校或企業請假之用途。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item border-b border-borderSubtle">
+          <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between gap-5 text-left text-charcoal cursor-pointer" aria-expanded="false">
+            <span class="text-base md:text-lg font-bold">4. 返台後需要完成哪些社群分享與心得義務？</span>
+            <span class="faq-icon w-7 h-7 min-w-[28px] border border-charcoal flex items-center justify-center font-bold text-lg" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="pb-6 text-sm text-neutralGray leading-relaxed">
+                每位正式學員於活動結束返台後，需完成以下兩項指定任務（作為保證金返還依據）：
+                <ul class="list-disc pl-5 mt-2 space-y-1.5">
+                  <li><strong class="text-charcoal">公開社群貼文：</strong>在 FB 或 IG 公開分享「課程活動交流」、「文化體驗」及「企業參訪」，共計 <strong class="text-charcoal">3 篇不同主題的心得貼文（非限時動態）</strong>，並標記溫世仁文教基金會的社群媒體。</li>
+                  <li><strong class="text-charcoal">圖文心得報告：</strong>繳交 <strong class="text-charcoal">1,000 字以上</strong>圖文心得報告（格式不限），包含學習感想及如何應用在後續職場等內容。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item border-b border-borderSubtle">
+          <button type="button" class="faq-trigger w-full py-6 flex items-center justify-between gap-5 text-left text-charcoal cursor-pointer" aria-expanded="false">
+            <span class="text-base md:text-lg font-bold">5. 40 小時公益服務時數如何計算與執行？</span>
+            <span class="faq-icon w-7 h-7 min-w-[28px] border border-charcoal flex items-center justify-center font-bold text-lg" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="pb-6 text-sm text-neutralGray leading-relaxed">
+                獲正式錄取學員，於完整參與海外班活動返臺後，須承諾回饋基金會公益服務時數<strong class="text-charcoal">至少 40 小時</strong>，並投入於「溫叨社群回饋任務」（涵蓋 NXT Fresh Program 推廣、社群網絡與活動策劃、志願服務與導師傳承、企業合作與專案推動等四大領域），本會保留對本條文之最終解釋及決議權。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. HIGH-CONTRAST FINAL CTA & 4-COLUMN FOOTER -->
+  <section id="apply" class="relative bg-charcoal text-white section-spacing overflow-hidden">
+    <!-- Subtle 1.5px #F6AB00 Geometric Ring Accents -->
+    <svg class="hidden md:block absolute -right-28 top-1/2 -translate-y-1/2 w-[480px] h-[480px] pointer-events-none opacity-35" viewBox="0 0 480 480" fill="none" aria-hidden="true">
+      <circle cx="240" cy="240" r="230" stroke="#F6AB00" stroke-width="1.5" />
+      <circle cx="240" cy="240" r="175" stroke="#F6AB00" stroke-width="1.5" stroke-dasharray="6 6" />
+      <circle cx="240" cy="240" r="110" stroke="#F6AB00" stroke-width="1.5" />
+    </svg>
+
+    <div class="max-w-[1280px] mx-auto px-6 relative z-10">
+      <div class="max-w-3xl reveal">
+        <span class="caption-tag text-accent">EXPLORE MALAYSIA · 2027 COHORT</span>
+        <h2 class="text-3xl md:text-5xl font-extrabold leading-tight text-white mt-4 mb-5">
+          探索馬來西亞，開啟您的海外學習之旅！
+        </h2>
+        <p class="text-base md:text-lg text-gray-300 mb-9 leading-relaxed">
+          線上報名截止：<strong class="text-white">3月21日（日）23:59</strong>（送出後無法更動）｜計畫書繳交截止：<strong class="text-white">3月28日（日）23:59</strong>（準時提交獲 1 點積分）。正取名額至多 5 名，立即行動！
+        </p>
+        <a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-4 text-base">
+          立即填寫報名表單 →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#262626] text-gray-300 pt-16 pb-10 border-t border-neutral-700 text-sm">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-9 pb-12 border-b border-neutral-700">
+        <div class="lg:col-span-5">
+          <div class="text-white font-bold text-base tracking-wide mb-4">2027 NXT Fresh 人才培育計畫｜海外班</div>
+          <p class="leading-relaxed max-w-sm text-gray-400">
+            財團法人溫世仁文教基金會主辦，結合海內外資源與合作企業實務議題，培育具備跨文化領導力與實戰解題力之青年人才。
+          </p>
+        </div>
+
+        <div class="lg:col-span-2">
+          <div class="text-white font-bold text-sm tracking-wide mb-4">快速導覽</div>
+          <ul class="space-y-2.5">
+            <li><a href="#features" class="hover:text-accent transition-colors">三大培育目標</a></li>
+            <li><a href="#retrospective" class="hover:text-accent transition-colors">歷屆活動回顧</a></li>
+            <li><a href="#testimonials" class="hover:text-accent transition-colors">學長姐真實見證</a></li>
+            <li><a href="#toolkit" class="hover:text-accent transition-colors">徵選互動工具箱</a></li>
+            <li><a href="#journey" class="hover:text-accent transition-colors">吉隆坡 9 日行程</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <div class="text-white font-bold text-sm tracking-wide mb-4">計畫書與聯絡</div>
+          <ul class="space-y-2.5">
+            <li><a href="mailto:nxtfresh@saylingwen.org" class="hover:text-accent transition-colors break-all">nxtfresh@saylingwen.org</a></li>
+            <li><a href="https://forms.cloud.microsoft/r/MS4SK4g2XN" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">線上報名表單 ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <div class="text-white font-bold text-sm tracking-wide mb-4">複審面試場地資訊</div>
+          <p class="leading-relaxed text-gray-400">
+            溫世仁文教基金會<br />
+            台北市樂群二路 267 號 7 樓<br />
+            面試日期：2027/4/24（六）09:30–16:30
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-3 text-gray-400 text-xs">
+        <p>*本會保有最終修改、變更、活動解釋及取消本活動之權利，若有相關異動將會另行通知。</p>
+        <p>© 2027 財團法人溫世仁文教基金會 Sayling Wen Cultural &amp; Educational Foundation</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR RETROSPECTIVE GALLERY -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="bg-white border-2 border-charcoal max-w-4xl w-full overflow-hidden relative">
+      <button type="button" id="lightbox-close" aria-label="關閉預覽視窗" class="absolute top-3 right-3 z-10 w-10 h-10 bg-charcoal text-white font-bold text-lg flex items-center justify-center hover:bg-accent hover:text-charcoal transition-colors">
+        ✕
+      </button>
+      <div class="bg-surface max-h-[65vh] overflow-hidden flex items-center justify-center border-b border-borderSubtle">
+        <img id="lightbox-img" src="" alt="" class="max-h-[65vh] w-auto object-contain" />
+      </div>
+      <div class="p-6 md:p-8">
+        <span id="lightbox-cat" class="inline-block px-2.5 py-0.5 bg-accent text-charcoal text-xs font-extrabold mb-2"></span>
+        <h3 id="lightbox-title" class="text-xl font-extrabold text-charcoal"></h3>
+        <p id="lightbox-desc" class="text-sm text-neutralGray mt-2 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODULAR JAVASCRIPT -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Toast Utility
+      const toastEl = document.getElementById('swiss-toast');
+      let toastTimeout;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('is-shown');
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => toastEl.classList.remove('is-shown'), 2600);
+      }
+
+      function copyText(text, label) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => fallbackCopy(text, label));
+        } else {
+          fallbackCopy(text, label);
+        }
+      }
+
+      function fallbackCopy(text, label) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(label);
+        } catch (err) {
+          showToast('請手動選取並複製文字');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // 1. Reading Progress Bar & Desktop Parallax
+      const progressBar = document.getElementById('reading-progress');
+      const parallaxRing = document.getElementById('parallax-ring');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function handleScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressBar.style.width = progress + '%';
+
+        if (!prefersReducedMotion && parallaxRing && window.innerWidth >= 1024) {
+          const offset = Math.max(-20, Math.min(20, (scrollTop - 150) * 0.05));
+          parallaxRing.style.transform = `translateY(${offset}px)`;
+        }
+      }
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // 2. Mobile Drawer
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 3. Scroll Reveal & Counters
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+      let countersStarted = false;
+      const metricsBar = document.getElementById('metrics-bar');
+      const counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !countersStarted) {
+              countersStarted = true;
+              const nums = document.querySelectorAll('.counter');
+              const duration = prefersReducedMotion ? 0 : 1400;
+              const startTime = performance.now();
+              function step(now) {
+                const t = duration === 0 ? 1 : Math.min(1, (now - startTime) / duration);
+                const easeOut = 1 - Math.pow(1 - t, 3);
+                nums.forEach((el) => {
+                  const target = parseInt(el.dataset.target, 10);
+                  el.textContent = Math.round(target * easeOut);
+                });
+                if (t < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+              counterObserver.disconnect();
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+      if (metricsBar) counterObserver.observe(metricsBar);
+
+      // 4. Retrospective Gallery Data (17 Authentic Photos) & Lightbox
+      const galleryData = [
+        { cat: 'workshop', catLabel: '工作坊紀實', span: 'lg:col-span-6', img: 'assets/workshop-01.jpg', title: '業師互動引導與結構化思維訓練', desc: '業師於小組桌邊透過立體教具與商業框架，引導台、港、星、馬學員拆解問題並激發創新解方。' },
+        { cat: 'workshop', catLabel: '工作坊紀實', span: 'lg:col-span-6', img: 'assets/workshop-02.jpg', title: '馬來西亞莫納什大學講師圓桌深度對談', desc: '圍坐成圓圈的扁平化對話形式，結合基金會 4C 與 FIT/HUG 核心培育架構展開跨文化交流。' },
+        { cat: 'workshop', catLabel: '工作坊紀實', span: 'lg:col-span-4', img: 'assets/workshop-03.jpg', title: '跨國青年全體大合照', desc: '來自台灣、香港、新加坡與馬來西亞的學員齊聚吉隆坡，展現跨文化社群的凝聚力與活力。' },
+        { cat: 'workshop', catLabel: '工作坊紀實', span: 'lg:col-span-4', img: 'assets/workshop-04.jpg', title: '全英文實戰工作坊專題講授', desc: '全場以全英文進行課程講授與小組討論，訓練學員在國際職場環境中的聆聽與快速反應能力。' },
+        { cat: 'enterprise', catLabel: '企業參訪回顧', span: 'lg:col-span-4', img: 'assets/enterprise-01.jpg', title: '馬來西亞國家郵政（Pos Malaysia）參訪', desc: '走進馬來西亞歷史最悠久的國家級物流與郵政機構，與歷代復古郵筒合影並了解其數位轉型歷程。' },
+        { cat: 'enterprise', catLabel: '企業參訪回顧', span: 'lg:col-span-6', img: 'assets/enterprise-02.jpg', title: 'CloudMile 萬里雲馬來西亞辦公室參訪', desc: '參訪亞洲領先的雲端與 AI 科技企業，第一手洞察東南亞數位轉型趨勢與跨國科技人才需求。' },
+        { cat: 'teamwork', catLabel: '團隊合作課程', span: 'lg:col-span-6', img: 'assets/teamwork-06.jpg', title: '報紙懸空橋跨國協作成果合影', desc: '跨國小組運用有限報紙與材料打造橫跨兩桌的承重懸空橋，見證溝通與信任累積的團隊成果。' },
+        { cat: 'teamwork', catLabel: '團隊合作課程', span: 'lg:col-span-4', img: 'assets/teamwork-01.jpg', title: '限時挑戰中的分工與結構設計', desc: '面對語言與文化差異，小組成員迅速分配捲紙管、固定與測量任務，展現高效協作默契。' },
+        { cat: 'teamwork', catLabel: '團隊合作課程', span: 'lg:col-span-4', img: 'assets/teamwork-02.jpg', title: '倒數計時下的報紙高塔延伸挑戰', desc: '在嚴格時間壓力下合力將結構向上延伸並確保底部三角形支撐穩固。' },
+        { cat: 'teamwork', catLabel: '團隊合作課程', span: 'lg:col-span-4', img: 'assets/teamwork-03.jpg', title: '高塔穩定度與抗震壓力測試', desc: '業師親自推動桌面模擬外力震動測試，檢驗各組方案在真實情境下的結構韌性。' },
+        { cat: 'teamwork', catLabel: '團隊合作課程', span: 'lg:col-span-6', img: 'assets/teamwork-04.jpg', title: '竹籤與橡皮筋桁架力學節點編織', desc: '進階橋梁挑戰中，學員巧用三角形桁架原理將竹籤、吸管與報紙捲精準串接。' },
+        { cat: 'teamwork', catLabel: '團隊合作課程', span: 'lg:col-span-6', img: 'assets/teamwork-05.jpg', title: '有限材料盤點與最佳化資源配置', desc: '在執行前先將竹籤、吸管、紙膠帶與報紙分類盤點，落實商業專案中的資源管理思維。' },
+        { cat: 'culture', catLabel: '文化體驗足跡', span: 'lg:col-span-4', img: 'assets/culture-01.jpg', title: '皇家雪蘭莪（Royal Selangor）錫鑞工藝館', desc: '造訪馬來西亞百年皇室認證錫鑞品牌，於戶外世界最大錫杯地標前留下青春足跡。' },
+        { cat: 'culture', catLabel: '文化體驗足跡', span: 'lg:col-span-4', img: 'assets/culture-02.jpg', title: '數千個錫杯堆疊而成的雙子星塔裝置', desc: '欣賞結合在地傳統錫鑞工藝與吉隆坡現代地標美學的館內經典藝術裝置。' },
+        { cat: 'culture', catLabel: '文化體驗足跡', span: 'lg:col-span-4', img: 'assets/culture-04.jpg', title: '吉隆坡黑風洞（Batu Caves）彩虹階梯', desc: '走訪馬來西亞最具代表性的印度教聖地與天然石灰岩洞穴，體驗多元宗教與文化共融。' },
+        { cat: 'culture', catLabel: '文化體驗足跡', span: 'lg:col-span-6', img: 'assets/culture-03.jpg', title: '道地南洋美食交流晚宴', desc: '品嚐炭烤沙嗲串、參巴烤魔鬼魚與新鮮椰子水，在餐桌輕鬆氛圍中深化跨國夥伴情誼。' },
+        { cat: 'culture', catLabel: '文化體驗足跡', span: 'lg:col-span-6', img: 'assets/culture-05.jpg', title: '吉隆坡經典砂鍋肉骨茶體驗', desc: '深入探索南洋華人飲食歷史與文化脈絡，感受吉隆坡獨有的城市溫度。' }
+      ];
+
+      const galleryGrid = document.getElementById('gallery-grid');
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCat = document.getElementById('lightbox-cat');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxDesc = document.getElementById('lightbox-desc');
+
+      function renderGallery(filter) {
+        const items = filter === 'all' ? galleryData : galleryData.filter((item) => item.cat === filter);
+        galleryGrid.innerHTML = items
+          .map((item) => {
+            const colSpan = filter === 'all' ? item.span : 'lg:col-span-4';
+            return `
+              <div class="gallery-item ${colSpan} bg-white border border-borderSubtle hover:border-charcoal flex flex-col cursor-pointer group transition-colors" data-index="${galleryData.indexOf(item)}" tabindex="0" role="button" aria-label="檢視照片：${item.title}">
+                <div class="h-60 overflow-hidden bg-surface border-b border-borderSubtle relative">
+                  <img
+                    src="${item.img}"
+                    onerror="this.onerror=null;this.src='https://placehold.co/800x500/F8F9FA/333333?text=${encodeURIComponent(item.catLabel)}';"
+                    alt="${item.title}"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-charcoal text-xs font-extrabold border border-charcoal">${item.catLabel}</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                  <div>
+                    <h3 class="font-bold text-base text-charcoal group-hover:text-accentHover transition-colors">${item.title}</h3>
+                    <p class="text-xs text-neutralGray mt-1.5 line-clamp-2 leading-relaxed">${item.desc}</p>
+                  </div>
+                  <div class="mt-3 text-xs font-bold text-charcoal">點擊放大檢視 →</div>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        galleryGrid.querySelectorAll('.gallery-item').forEach((card) => {
+          const openModal = () => {
+            const data = galleryData[parseInt(card.dataset.index, 10)];
+            lightboxImg.src = data.img;
+            lightboxImg.alt = data.title;
+            lightboxCat.textContent = data.catLabel;
+            lightboxTitle.textContent = data.title;
+            lightboxDesc.textContent = data.desc;
+            lightboxModal.classList.remove('hidden');
+            lightboxModal.classList.add('flex');
+          };
+          card.addEventListener('click', openModal);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openModal();
+            }
+          });
+        });
+      }
+
+      document.querySelectorAll('.gallery-filter').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.gallery-filter').forEach((b) => {
+            b.classList.remove('bg-charcoal', 'text-white');
+            b.classList.add('bg-white', 'text-charcoal');
+          });
+          btn.classList.remove('bg-white', 'text-charcoal');
+          btn.classList.add('bg-charcoal', 'text-white');
+          renderGallery(btn.dataset.filter);
+        });
+      });
+
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      }
+      document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
+      });
+
+      renderGallery('all');
+
+      // 5. Toolkit Tabs
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.dataset.tab;
+          tabBtns.forEach((b) => {
+            b.classList.remove('bg-accent', 'border-accent');
+            b.classList.add('bg-white', 'border-borderSubtle');
+            b.setAttribute('aria-selected', 'false');
+          });
+          tabPanels.forEach((p) => p.classList.remove('is-active'));
+
+          btn.classList.remove('bg-white', 'border-borderSubtle');
+          btn.classList.add('bg-accent', 'border-accent');
+          btn.setAttribute('aria-selected', 'true');
+          document.getElementById(targetId).classList.add('is-active');
+        });
+      });
+
+      // 6. 30s Eligibility Checker
+      const eligCbs = document.querySelectorAll('.elig-cb');
+      const eligCard = document.getElementById('elig-status-card');
+      const eligTitle = document.getElementById('elig-status-title');
+      const eligFill = document.getElementById('elig-progress-fill');
+      const eligCountText = document.getElementById('elig-count-text');
+
+      eligCbs.forEach((cb) => {
+        cb.addEventListener('change', () => {
+          const checked = document.querySelectorAll('.elig-cb:checked').length;
+          eligCountText.textContent = `${checked} / 4 項`;
+          eligFill.style.width = `${(checked / 4) * 100}%`;
+
+          if (checked === 4) {
+            eligCard.classList.remove('bg-white');
+            eligCard.classList.add('bg-accent', 'border-charcoal');
+            eligFill.classList.remove('bg-accent');
+            eligFill.classList.add('bg-charcoal');
+            eligTitle.textContent = '恭喜！你完全符合 2027 海外班報名資格';
+          } else {
+            eligCard.classList.add('bg-white');
+            eligCard.classList.remove('bg-accent', 'border-charcoal');
+            eligFill.classList.add('bg-accent');
+            eligFill.classList.remove('bg-charcoal');
+            eligTitle.textContent = '請勾選左側 4 項報名條件';
+          }
+        });
+      });
+
+      // 7. Proposal Filename Generator
+      const inputName = document.getElementById('input-fullname');
+      const inputDate = document.getElementById('input-date');
+      const outputFilename = document.getElementById('generated-filename');
+
+      function updateFilename() {
+        const cleanName = inputName.value.trim() || '溫世仁';
+        const cleanDate = inputDate.value.trim().replace(/[^0-9]/g, '') || '20270325';
+        outputFilename.textContent = `2027海外班計畫書_${cleanName}_${cleanDate}.pdf`;
+      }
+      inputName.addEventListener('input', updateFilename);
+      inputDate.addEventListener('input', updateFilename);
+
+      document.getElementById('copy-filename-btn').addEventListener('click', () => {
+        copyText(outputFilename.textContent, `已複製檔名：${outputFilename.textContent}`);
+      });
+      document.getElementById('copy-email-btn').addEventListener('click', () => {
+        copyText('nxtfresh@saylingwen.org', '已複製信箱：nxtfresh@saylingwen.org');
+      });
+
+      // 8. Appendix 1 Task Bank
+      const tasksData = [
+        { id: 1, cat: '計畫推廣', title: '推廣 NXT Fresh Program', desc: '透過社群媒體、溫叨網絡及企業資源，協助基金會進行招生宣傳，提升計畫報名人數與計畫公益效力。' },
+        { id: 2, cat: '計畫推廣', title: '社群擴展與計畫曝光', desc: '運用個人影響力在社群平台、校園組織、企業內部等場域，提升計畫能見度，吸引更多優秀學員參與。' },
+        { id: 3, cat: '計畫推廣', title: '人物故事分享', desc: '親自分享參與 NXT Fresh Program 的成長與收穫，提升計畫的公信力與吸引力。' },
+        { id: 4, cat: '社群策劃', title: '策劃溫拼友聚會與社群交流活動', desc: '協助組織或協助舉辦線上/線下溫拼友交流活動，促進溫拼友情感連結與專業合作。' },
+        { id: 5, cat: '社群策劃', title: '建立專業交流平台', desc: '親自在溫叨社群平台上分享職涯發展、創業經驗、學習心得，維運專業學習交流社群。' },
+        { id: 6, cat: '社群策劃', title: '促進溫拼友互動', desc: '帶動鼓勵溫拼友在社群平台上分享職涯成長、學習心得等內容。' },
+        { id: 7, cat: '志願導師', title: '擔任基金會活動志工', desc: '協助基金會主辦的頒獎典禮、論壇、工作坊、選拔評選等活動，支援現場運作。' },
+        { id: 8, cat: '志願導師', title: '導師 / 經驗傳承', desc: '協助擔任計畫學員的導師或職涯夥伴，提供專業指導、求職建議、職涯發展方向，幫助學員更快適應職場。' },
+        { id: 9, cat: '企業媒合', title: '媒合企業資源', desc: '協助引薦任職企業與基金會合作，包括企業參訪、業界導師計畫、職缺媒合等。' },
+        { id: 10, cat: '企業媒合', title: '促成企業合作', desc: '協助引薦具有社會影響力的企業，促成基金會與企業在人才培育、創新專案上的合作。' },
+        { id: 11, cat: '企業媒合', title: '產學合作與實習機會', desc: '協助引薦企業與基金會合作，為學員提供企業實習、專案合作等學習機會。' }
+      ];
+
+      let activeTaskCat = 'all';
+      const selectedTaskIds = new Set();
+      const tasksGridEl = document.getElementById('tasks-grid');
+      const draftListEl = document.getElementById('draft-list');
+
+      function renderTasksGrid() {
+        const filtered = activeTaskCat === 'all' ? tasksData : tasksData.filter((t) => t.cat === activeTaskCat);
+        tasksGridEl.innerHTML = filtered
+          .map((t) => {
+            const isSel = selectedTaskIds.has(t.id);
+            return `
+              <div class="p-5 border transition-colors cursor-pointer flex flex-col justify-between ${isSel ? 'bg-accent text-charcoal border-charcoal' : 'bg-white text-charcoal border-borderSubtle hover:border-charcoal'}" data-id="${t.id}" tabindex="0" role="button" aria-pressed="${isSel}">
+                <div>
+                  <div class="text-xs font-bold ${isSel ? 'text-charcoal' : 'text-neutralGray'} mb-1">${t.cat}</div>
+                  <div class="text-base font-bold mb-2">${t.title}</div>
+                  <p class="text-xs ${isSel ? 'text-charcoal' : 'text-neutralGray'} leading-relaxed">${t.desc}</p>
+                </div>
+                <div class="mt-3.5 text-xs font-extrabold">
+                  ${isSel ? '✓ 已加入右側清單' : '+ 點擊加入清單'}
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        tasksGridEl.querySelectorAll('[data-id]').forEach((card) => {
+          const toggle = () => {
+            const id = parseInt(card.dataset.id, 10);
+            if (selectedTaskIds.has(id)) selectedTaskIds.delete(id);
+            else selectedTaskIds.add(id);
+            renderTasksGrid();
+            renderDraftList();
+          };
+          card.addEventListener('click', toggle);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              toggle();
+            }
+          });
+        });
+      }
+
+      function renderDraftList() {
+        if (selectedTaskIds.size === 0) {
+          draftListEl.innerHTML = '<p class="text-xs text-neutralGray py-4">尚未挑選任務卡片。</p>';
+          return;
+        }
+        const chosen = tasksData.filter((t) => selectedTaskIds.has(t.id));
+        draftListEl.innerHTML = chosen
+          .map(
+            (t) => `
+            <div class="p-2.5 bg-surface border-l-4 border-accent text-xs font-bold flex justify-between items-center gap-2">
+              <span>【${t.cat}】${t.title}</span>
+              <button type="button" data-remove="${t.id}" aria-label="移除 ${t.title}" class="font-extrabold text-charcoal px-1">✕</button>
+            </div>
+          `
+          )
+          .join('');
+
+        draftListEl.querySelectorAll('[data-remove]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            selectedTaskIds.delete(parseInt(btn.dataset.remove, 10));
+            renderTasksGrid();
+            renderDraftList();
+          });
+        });
+      }
+
+      document.querySelectorAll('.filter-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          document.querySelectorAll('.filter-pill').forEach((p) => {
+            p.classList.remove('bg-charcoal', 'text-white', 'border-charcoal');
+            p.classList.add('bg-white', 'text-charcoal', 'border-borderSubtle');
+          });
+          pill.classList.remove('bg-white', 'text-charcoal', 'border-borderSubtle');
+          pill.classList.add('bg-charcoal', 'text-white', 'border-charcoal');
+          activeTaskCat = pill.dataset.cat;
+          renderTasksGrid();
+        });
+      });
+
+      document.getElementById('copy-draft-btn').addEventListener('click', () => {
+        if (selectedTaskIds.size === 0) {
+          showToast('請先點擊左側任務卡片加入清單');
+          return;
+        }
+        const lines = tasksData
+          .filter((t) => selectedTaskIds.has(t.id))
+          .map((t, i) => `${i + 1}. 【${t.cat}】${t.title}：${t.desc}`)
+          .join('\n');
+        copyText(`【2027 NXT Fresh 海外班｜溫叨社群回饋任務靈感】\n${lines}`, `已複製 ${selectedTaskIds.size} 項回饋任務靈感`);
+      });
+
+      renderTasksGrid();
+
+      // 9. 9-Day Kuala Lumpur Itinerary Explorer
+      const klDays = [
+        { day: 'Day 1', date: '7/17 (六)', cohort: '台灣學員專屬暖身', title: '搭機前往馬來西亞（吉隆坡）並入住旅館', daytime: '搭機前往馬來西亞（吉隆坡）並入住旅館', evening: '自由行程' },
+        { day: 'Day 2', date: '7/18 (日)', cohort: '晚間起四國學員會師', title: '馬來西亞文化體驗 × 實戰工作坊 0', daytime: '馬來西亞文化體驗行程（僅台灣學員參與）', evening: '實戰工作坊 0｜學員報到與團隊認識（港、星、馬學員正式加入）' },
+        { day: 'Day 3', date: '7/19 (一)', cohort: '四國跨文化團隊', title: '實戰工作坊 1｜團隊建立與合作訓練', daytime: '實戰工作坊 1｜團隊建立與合作訓練', evening: '自由行程' },
+        { day: 'Day 4', date: '7/20 (二)', cohort: '四國跨文化團隊', title: '實戰工作坊 2｜企業參訪與問題拆解', daytime: '實戰工作坊 2｜企業參訪與問題拆解', evening: '團隊小組任務討論' },
+        { day: 'Day 5', date: '7/21 (三)', cohort: '四國跨文化團隊', title: '實戰工作坊 3｜需求確認與方案發想', daytime: '實戰工作坊 3｜需求確認與方案發想', evening: '團隊小組任務討論' },
+        { day: 'Day 6', date: '7/22 (四)', cohort: '四國跨文化團隊', title: '實戰工作坊 4｜方案微調與企業回饋', daytime: '實戰工作坊 4｜方案微調與企業回饋', evening: '團隊小組任務討論' },
+        { day: 'Day 7', date: '7/23 (五)', cohort: '四國跨文化團隊', title: '實戰工作坊 5｜最終提案製作與彩排', daytime: '實戰工作坊 5｜最終提案製作與彩排', evening: '最終提案準備與彩排' },
+        { day: 'Day 8', date: '7/24 (六)', cohort: '四國跨文化團隊', title: '實戰工作坊 6｜提案發表與職涯活動', daytime: '實戰工作坊 6｜提案發表與職涯活動', evening: '結訓交流活動' },
+        { day: 'Day 9', date: '7/25 (日)', cohort: '賦歸返台', title: '旅館退房並搭機返回台灣', daytime: '旅館退房並搭機返回台灣', evening: '平安返抵台灣' }
+      ];
+
+      let activeDayIndex = 0;
+      let showingAllDays = false;
+      const pillsGrid = document.getElementById('day-pills-grid');
+      const detailCard = document.getElementById('day-detail-card');
+      const allDaysSummary = document.getElementById('all-days-summary');
+      const singleDayExplorer = document.getElementById('single-day-explorer');
+      const toggleAllDaysBtn = document.getElementById('toggle-all-days-btn');
+
+      function renderDayExplorer() {
+        pillsGrid.innerHTML = klDays
+          .map(
+            (d, idx) => `
+            <button type="button" class="rounded-[4px] py-2 px-1.5 text-xs font-bold border border-charcoal cursor-pointer transition-colors ${idx === activeDayIndex ? 'bg-charcoal text-white' : 'bg-white/80 text-charcoal hover:bg-white'}" data-day="${idx}">
+              ${d.day}
+            </button>
+          `
+          )
+          .join('');
+
+        pillsGrid.querySelectorAll('[data-day]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeDayIndex = parseInt(btn.dataset.day, 10);
+            renderDayExplorer();
+          });
+        });
+
+        const cur = klDays[activeDayIndex];
+        detailCard.innerHTML = `
+          <div class="inline-block text-xs font-extrabold px-2.5 py-1 bg-accent text-charcoal mb-3">${cur.day}・${cur.date}｜${cur.cohort}</div>
+          <h3 class="card-h3 text-charcoal">${cur.title}</h3>
+          <div class="mt-4 pt-4 border-t border-borderSubtle">
+            <div class="text-xs font-bold tracking-wider text-neutralGray uppercase">上午 / 下午行程</div>
+            <div class="text-base font-bold text-charcoal mt-1">${cur.daytime}</div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-borderSubtle">
+            <div class="text-xs font-bold tracking-wider text-neutralGray uppercase">晚上行程</div>
+            <div class="text-base font-bold text-charcoal mt-1">${cur.evening}</div>
+          </div>
+        `;
+      }
+
+      allDaysSummary.innerHTML = klDays
+        .map(
+          (d) => `
+          <div class="bg-white text-charcoal border border-charcoal p-4 text-sm">
+            <div class="flex justify-between items-center mb-1">
+              <strong>${d.day}（${d.date}）</strong>
+              <span class="text-xs bg-accent text-charcoal px-2 py-0.5 font-extrabold">${d.cohort}</span>
+            </div>
+            <div>白天：${d.daytime}</div>
+            <div class="text-neutralGray">晚上：${d.evening}</div>
+          </div>
+        `
+        )
+        .join('');
+
+      toggleAllDaysBtn.addEventListener('click', () => {
+        showingAllDays = !showingAllDays;
+        if (showingAllDays) {
+          singleDayExplorer.classList.add('hidden');
+          allDaysSummary.classList.remove('hidden');
+          allDaysSummary.classList.add('flex');
+          toggleAllDaysBtn.textContent = '返回單日切換檢視';
+        } else {
+          singleDayExplorer.classList.remove('hidden');
+          allDaysSummary.classList.add('hidden');
+          allDaysSummary.classList.remove('flex');
+          toggleAllDaysBtn.textContent = '檢視完整 9 日總表';
+        }
+      });
+
+      renderDayExplorer();
+
+      // 10. FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.parentElement;
+          const isOpen = item.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+          const icon = trigger.querySelector('.faq-icon');
+          if (icon) icon.textContent = isOpen ? '−' : '+';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
